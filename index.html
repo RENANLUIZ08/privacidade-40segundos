@@ -1,5 +1,243 @@
 <!DOCTYPE html>
-<html><body>
-<h1>Política de Privacidade - 40 Segundos de História</h1>
-<p>Aplicativo exclusivo para automação de publicações na conta @40segundosdehistoria. Não coletamos dados de terceiros.</p>
-</body></html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade | 40 Segundos de História</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-primary: #0b0d12;
+      --bg-card: #131722;
+      --bg-highlight: #1a202e;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --accent-gold: #e2b04a;
+      --accent-gold-soft: rgba(226, 176, 74, 0.14);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(226, 176, 74, 0.07), transparent 40%),
+        radial-gradient(circle at 85% 90%, rgba(99, 102, 241, 0.06), transparent 40%);
+      color: var(--text-primary);
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 3rem 1.25rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 780px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 3rem 2.5rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.65);
+    }
+
+    header {
+      text-align: center;
+      padding-bottom: 2rem;
+      margin-bottom: 2.25rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-gold-soft);
+      color: var(--accent-gold);
+      border: 1px solid rgba(226, 176, 74, 0.3);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #ffffff;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .subtitle strong {
+      color: var(--accent-gold);
+      font-weight: 500;
+    }
+
+    section {
+      margin-bottom: 2rem;
+    }
+
+    h2 {
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 0.65rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      background: var(--accent-gold);
+      border-radius: 2px;
+    }
+
+    p {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      margin-bottom: 0.75rem;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 0.5rem;
+    }
+
+    ul li {
+      position: relative;
+      padding-left: 1.4rem;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+
+    ul li::before {
+      content: "•";
+      position: absolute;
+      left: 0.25rem;
+      color: var(--accent-gold);
+      font-weight: bold;
+    }
+
+    .info-box {
+      background: var(--bg-highlight);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--accent-gold);
+      border-radius: 10px;
+      padding: 1.25rem 1.4rem;
+      margin-top: 1rem;
+    }
+
+    .info-box p {
+      margin-bottom: 0;
+      font-size: 0.92rem;
+    }
+
+    a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s ease;
+    }
+
+    a:hover {
+      border-bottom-color: var(--accent-gold);
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 2rem 1.4rem;
+      }
+      h1 {
+        font-size: 1.55rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Documento Oficial • 40 Segundos Media</span>
+      <h1>Política de Privacidade</h1>
+      <p class="subtitle">Aplicação oficial vinculada ao canal <strong>@40segundosdehistoria</strong></p>
+    </header>
+
+    <section>
+      <h2>1. Finalidade do Aplicativo</h2>
+      <p>
+        O aplicativo <strong>40 Segundos Bot</strong> é uma ferramenta interna de automação editorial desenvolvida exclusivamente para gerenciar, agendar e publicar conteúdos audiovisuais autorais (vídeos curtos e Reels educativos) no perfil oficial <a href="https://instagram.com" target="_blank" rel="noopener">@40segundosdehistoria</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Coleta e Uso de Dados</h2>
+      <p>
+        Respeitamos integralmente a privacidade dos usuários das plataformas Meta (Instagram e Facebook). Nossa integração opera sob políticas estritas de uso mínimo de dados:
+      </p>
+      <ul>
+        <li>Não coletamos, armazenamos, vendemos ou compartilhamos dados pessoais de seguidores, visitantes ou terceiros.</li>
+        <li>As permissões concedidas pela Meta Graph API são utilizadas unicamente para autenticação da própria conta comercial administrada pelo portfólio <strong>40 Segundos Media</strong> e publicação de mídias próprias.</li>
+        <li>Nenhuma informação de mensagens privadas ou perfis externos é processada em bancos de dados externos.</li>
+      </ul>
+    </section>
+
+    <section id="exclusao-dados">
+      <h2>3. Instruções de Exclusão de Dados</h2>
+      <p>
+        Como não armazenamos dados pessoais de usuários externos em nossos servidores, não há registros pessoais retidos. Ainda assim, caso deseje revogar qualquer vínculo ou solicitar confirmação de remoção de dados associados à plataforma Meta:
+      </p>
+      <div class="info-box">
+        <p>
+          Envie um e-mail para <a href="mailto:40segundosdehistoria@gmail.com">40segundosdehistoria@gmail.com</a> com o assunto <strong>"Exclusão de Dados"</strong>, ou remova diretamente o acesso nas configurações da sua conta em <em>Configurações &gt; Apps e Sites</em> no Facebook/Instagram.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Contato e Responsável</h2>
+      <p>
+        Para dúvidas sobre esta Política de Privacidade ou sobre o funcionamento editorial do canal, entre em contato pelo e-mail oficial: <a href="mailto:40segundosdehistoria@gmail.com">40segundosdehistoria@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      <span>© 2026 40 Segundos de História — Todos os direitos reservados.</span>
+      <span>Última atualização: Dezembro de 2026</span>
+    </footer>
+  </main>
+</body>
+</html>
